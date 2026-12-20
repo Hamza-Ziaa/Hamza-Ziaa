@@ -1,22 +1,87 @@
-# 👋Hi I'm Hamza
-Aspiring Data Scientist | Expertise in Machine Learning, Deep Learning, and Data Analysis | Proficient in Python, SQL, and Data Visualization | Certified Data Scientist<br><br>I am a highly motivated and detail-oriented Data Scientist with a robust educational background in Computer Science, Physics, and Mathematics. I hold certifications in Data Science and Artificial Intelligence from the Boston Institute of Analytics, which have enhanced my proficiency in programming, data analysis, and visualization. My expertise lies in applying machine learning and deep learning methodologies, as well as fine-tuning Large Language Models (LLMs) to solve complex problems.<br>
-## 📋Skills:<br>
-Programming & Data Analysis: Python, SQL, Numpy, Pandas, Matplotlib, Seaborn, Scikit-Learn<br><br>Data Visualization: Power BI, Tableau<br><br>Machine Learning & Deep Learning: Neural Networks, Generative AI<br><br>Additional Skills: Microsoft Excel, Mathematics, Organizational Skills, Social Skills<br>
-## 📌Key Project:<br>
-Sentiment Detection by Audio Files: Developed a deep learning model to detect sentiment from audio files, achieving an accuracy of 78%. This project involved data preprocessing, feature extraction using the MFCC method, and model training and evaluation.<br><br>I am an excellent communicator and a collaborative team player, seeking to leverage my technical skills and gain practical experience in a dynamic data science role. My goal is to drive impactful insights and solutions through innovative data science techniques.
+<div align="center">
 
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e293b,100:0ea5e9&height=175&section=header&text=Hi%2C%20I'm%20Hamza&fontSize=44&fontColor=f8fafc&fontAlignY=38&desc=Data%20Scientist%20%7C%20ML%20%26%20DL%20%7C%20LLM%20Fine-Tuning%20%7C%20Data%20Visualization&descAlignY=62&descAlign=50" alt="Hamza Banner" />
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/ihamza_zia) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/www.linkedin.com/in/hamza-zia-788093325) 
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&repeat=true&width=760&lines=Certified+Data+Scientist+%E2%80%A2+Python+%26+SQL;Building+Neural+Networks+%26+Fine-Tuning+LLMs;Turning+Raw+Signals+%26+Tables+into+Decisions)](https://git.io/typing-svg)
 
-## 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white)
-## 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Hamza-Ziaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Hamza-Ziaa&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-Ziaa&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<br/>
 
----
-[![](https://visitcount.itsvg.in/api?id=Hamza-Ziaa&icon=0&color=0)](https://visitcount.itsvg.in)
+[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/ihamza_zia)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-zia-788093325)
+[![Profile Views](https://komarev.com/ghpvc/?username=Hamza-Ziaa&label=Profile%20Views&color=0ea5e9&style=for-the-badge)](https://github.com/Hamza-Ziaa)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+</div>
+
+<br/>
+
+## About Me
+
+> Detail-oriented Data Scientist grounded in **Computer Science, Physics, and Mathematics**, holding certifications in Data Science & AI from the **Boston Institute of Analytics**. Focused on machine learning, deep learning, **LLM fine-tuning**, and clear analytical storytelling—translating complex datasets into practical, high-impact decisions.
+
+<br/>
+
+## Capabilities
+
+| Domain | Core Tools & Focus |
+| :--- | :--- |
+| **Programming & Analysis** | `Python` `SQL` `NumPy` `Pandas` `Matplotlib` `Seaborn` `Scikit-Learn` |
+| **Machine Learning & AI** | `Neural Networks` `Deep Learning` `Generative AI` `LLM Fine-Tuning` |
+| **BI & Visualization** | `Power BI` `Tableau` `Streamlit` |
+| **Foundations & Craft** | `Microsoft Excel` `Applied Mathematics` `Communication` `Team Collaboration` |
+
+<br/>
+
+## Featured Work
+
+<table>
+  <tr>
+    <td width="100%">
+      <strong>Sentiment Detection from Audio Files</strong> &nbsp;<code>78% Accuracy</code><br/>
+      End-to-end deep learning pipeline covering audio preprocessing, <strong>MFCC feature extraction</strong>, model training, and evaluation to classify vocal sentiment.
+    </td>
+  </tr>
+</table>
+
+<br/>
+
+## Tech Stack
+
+<div align="center">
+
+<a href="https://skillicons.dev">
+  <img src="https://skillicons.dev/icons?i=py,mysql,pytorch,tensorflow,sklearn,scikitlearn,git,github,vscode&perline=9" alt="Core Stack" />
+</a>
+
+<br/><br/>
+
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+![Keras](https://img.shields.io/badge/Keras-D00000?style=flat-square&logo=keras&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=plotly&logoColor=white)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat-square&logo=python&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
+
+</div>
+
+<br/>
+
+## GitHub Telemetry
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=Hamza-Ziaa&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&icon_color=38bdf8&text_color=e2e8f0" alt="Hamza GitHub Stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hamza-Ziaa&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=38bdf8&text_color=e2e8f0" alt="Top Languages" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=Hamza-Ziaa&theme=tokyonight&hide_border=true&background=0d1117&ring=38bdf8&fire=f97316&currStreakLabel=38bdf8" alt="GitHub Streak" />
+
+</div>
+
+<br/>
+
+<div align="center">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:1e293b,100:0f172a&height=95&section=footer" alt="Footer Wave" />
+</div>
